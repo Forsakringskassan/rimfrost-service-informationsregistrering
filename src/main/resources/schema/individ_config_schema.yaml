@@ -1,0 +1,41 @@
+$schema: "https://json-schema.org/draft/2020-12/schema"
+$title: IndividConfigSchema
+type: object
+
+required:
+  - individer
+
+additionalProperties: false
+
+properties:
+  individer:
+    type: ["array", "null"]
+    items:
+      type: object
+      required:
+        - id
+        - fysiskPerson
+      properties:
+        id:
+          type: string
+          format: uuid
+        fysiskPerson:
+          type: object
+          required:
+            - pnr
+            - fornamn
+            - efternamn
+            - kon
+          properties:
+            pnr:
+              type: string
+              minLength: 1
+            fornamn:
+              type: string
+              minLength: 1
+            efternamn:
+              type: string
+              minLength: 1
+            kon:
+              type: string
+              minLength: 1

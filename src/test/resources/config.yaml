@@ -1,0 +1,13 @@
+individer:
+  - id: bb127760-5aa8-4f64-9414-e05bc4cce2b8
+    fysiskPerson:
+      pnr: 19900101-1234
+      fornamn: Lisa
+      efternamn: Tass
+      kon: K
+  - id: fb741719-0fac-43fb-b3fc-0a7afdb84e6c
+    fysiskPerson:
+      pnr: 19900101-4444
+      fornamn: Karl
+      efternamn: von Doberman
+      kon: M
