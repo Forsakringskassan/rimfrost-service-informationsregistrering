@@ -2,6 +2,12 @@
 
 Changelog of rimfrost-service-informationsregistrering.
 
+## 0.1.0 (2026-12-28)
+
+### Features
+
+-  lägg till dep-check workflow för interna beroenden ([12f1a](https://github.com/Forsakringskassan/rimfrost-service-informationsregistrering/commit/12f1abf91fd61ea) Ulf Slunga)  
+
 ## 0.0.1 (2026-12-17)
 
 ### Features
